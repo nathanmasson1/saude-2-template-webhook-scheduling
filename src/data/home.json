@@ -1,0 +1,106 @@
+{
+  "hero": {
+    "badge": "Saúde com clareza, rotina e autonomia",
+    "title": "Recupere o controle da sua jornada de saúde",
+    "subtitle": "O De Volta ao Controle organiza informações de saúde em linguagem simples para ajudar você a entender exames, sinais do corpo, prevenção e próximos passos sem alarmismo.",
+    "ctaPrimary": {
+      "text": "Explorar guias",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Nossa abordagem",
+      "href": "/sobre"
+    },
+    "image": "/images/de-volta-hero.png",
+    "stats": [
+      {
+        "number": "3",
+        "label": "etapas: entender, organizar, agir"
+      },
+      {
+        "number": "100%",
+        "label": "conteúdo educativo"
+      },
+      {
+        "number": "24h",
+        "label": "para consultar no seu ritmo"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "12",
+        "suffix": "+",
+        "label": "temas de saúde",
+        "detail": "exames, sintomas, rotina e prevenção"
+      },
+      {
+        "number": "80",
+        "suffix": "+",
+        "label": "orientações práticas",
+        "detail": "preparo, sinais de alerta e perguntas ao médico"
+      },
+      {
+        "number": "3",
+        "suffix": "",
+        "label": "passos simples",
+        "detail": "entender, acompanhar e decidir com apoio"
+      },
+      {
+        "number": "0",
+        "suffix": "",
+        "label": "promessas milagrosas",
+        "detail": "conteúdo responsável e sem sensacionalismo"
+      }
+    ],
+    "brands": [
+      "Rotina saudável",
+      "Exames",
+      "Prevenção",
+      "Alimentação",
+      "Bem-estar",
+      "Consulta médica"
+    ]
+  },
+  "postsGrid": {
+    "label": "Guias recentes",
+    "title": "Informação para decidir com mais tranquilidade",
+    "subtitle": "Conteúdos objetivos para entender exames, acompanhar indicadores e preparar conversas melhores com profissionais de saúde.",
+    "limit": 6,
+    "ctaText": "Ver todos os guias",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o De Volta ao Controle",
+    "title": "Saúde explicada para",
+    "titleAccent": "a vida real",
+    "text1": "Acreditamos que informação boa diminui ansiedade e ajuda você a participar melhor das decisões sobre o próprio cuidado.",
+    "text2": "Nossos guias traduzem temas de saúde em passos práticos: o que observar, o que perguntar e quando buscar orientação profissional.",
+    "ctaPrimary": {
+      "text": "Conhecer o projeto",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Enviar mensagem",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Entenda sem pânico",
+        "description": "Explicações diretas para separar dúvidas comuns de sinais que pedem avaliação profissional."
+      },
+      {
+        "number": "02",
+        "title": "Organize seu cuidado",
+        "description": "Listas, preparos e ideias de perguntas para levar a consultas e exames."
+      },
+      {
+        "number": "03",
+        "title": "Prevenção possível",
+        "description": "Conteúdo para acompanhar hábitos, check-ups e pequenos ajustes sustentáveis."
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "label": "Início",
+      "href": "/",
+      "showCategories": false
+    },
+    {
+      "label": "Guias",
+      "href": "/blog",
+      "showCategories": true
+    },
+    {
+      "label": "Preparo",
+      "href": "/blog?cat=preparo"
+    },
+    {
+      "label": "Prevenção",
+      "href": "/blog?cat=checkups"
+    },
+    {
+      "label": "Sobre",
+      "href": "/sobre"
+    },
+    {
+      "label": "Contato",
+      "href": "/contato"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheça o De Volta ao Controle, um site de saúde com informação clara, responsável e prática.",
+    "image": "/images/de-volta-hero.png"
+  },
+  "hero": {
+    "label": "Sobre nós",
+    "title": "Informação de saúde",
+    "titleAccent": "sem perder o humano",
+    "subtitle": "Criamos conteúdos para ajudar pessoas a transformar dúvidas em perguntas melhores, organização e próximos passos seguros."
+  },
+  "story": {
+    "label": "Nossa proposta",
+    "title": "Clareza para",
+    "titleAccent": "cuidar com consciência",
+    "paragraphs": [
+      "O De Volta ao Controle nasceu para apoiar quem quer entender melhor a própria saúde sem cair em medo, promessas rápidas ou excesso de termos técnicos.",
+      "Falamos sobre exames, indicadores, preparo, prevenção e rotina de cuidado com uma linguagem simples, mas sempre reforçando o papel de profissionais qualificados.",
+      "Nosso objetivo é ajudar você a chegar a consultas e exames com menos ansiedade, melhores perguntas e mais autonomia para participar das decisões."
+    ],
+    "stats": [
+      {
+        "number": "100%",
+        "label": "educativo"
+      },
+      {
+        "number": "3",
+        "label": "passos"
+      },
+      {
+        "number": "12+",
+        "label": "temas"
+      },
+      {
+        "number": "0",
+        "label": "milagres"
+      }
+    ]
+  },
+  "values": {
+    "label": "Nossos valores",
+    "title": "O que guia cada conteúdo",
+    "subtitle": "Cada texto existe para informar com responsabilidade e respeitar a jornada de quem está buscando cuidado.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Responsabilidade",
+        "text": "Informamos sem substituir consulta, diagnóstico ou tratamento individual."
+      },
+      {
+        "number": "02",
+        "title": "Clareza",
+        "text": "Traduzimos termos técnicos para uma linguagem que ajuda na vida real."
+      },
+      {
+        "number": "03",
+        "title": "Autonomia",
+        "text": "Ajudamos você a organizar dúvidas, histórico e perguntas para profissionais."
+      },
+      {
+        "number": "04",
+        "title": "Prevenção",
+        "text": "Valorizamos acompanhamento, check-ups e hábitos sustentáveis ao longo do tempo."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Como ajudamos",
+    "title": "Uma jornada mais organizada",
+    "items": [
+      {
+        "year": "Entender",
+        "title": "Nomear a dúvida",
+        "text": "Explicamos conceitos, exames e sinais comuns para você saber por onde começar."
+      },
+      {
+        "year": "Preparar",
+        "title": "Chegar melhor ao atendimento",
+        "text": "Organizamos cuidados antes de exames e perguntas importantes para consultas."
+      },
+      {
+        "year": "Acompanhar",
+        "title": "Dar contexto aos resultados",
+        "text": "Mostramos como registrar mudanças e discutir próximos passos com profissionais."
+      },
+      {
+        "year": "Manter",
+        "title": "Construir rotina possível",
+        "text": "Falamos de prevenção e hábitos sem perfeccionismo nem promessa fácil."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Quer começar por um guia",
+    "titleAccent": "simples e direto?",
+    "text": "Explore os conteúdos e escolha o tema que faz sentido para o seu momento.",
+    "ctaPrimary": {
+      "text": "Ver guias",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    }
+  }
+}

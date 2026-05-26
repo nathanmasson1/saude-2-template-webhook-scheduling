@@ -1,0 +1,49 @@
+{
+  "name": "De Volta ao Controle",
+  "description": "Informação simples e responsável para você organizar sua rotina de saúde, entender exames e conversar melhor com profissionais.",
+  "url": "https://www.devoltaaocontrole.com.br",
+  "author": "De Volta ao Controle",
+  "language": "pt-BR",
+  "logo": "/images/logo-de-volta-ao-controle.svg",
+  "footerLogo": "/images/logo-de-volta-ao-controle-claro.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "DC",
+  "ctaText": "Começar pelos guias",
+  "ctaHref": "/blog",
+  "theme": {
+    "primary": "#0b7f79",
+    "accent": "#e45f4d",
+    "font": "outfit",
+    "dark": "#12313a"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "contato@devoltaaocontrole.com.br",
+    "phone": "",
+    "address": "",
+    "name": ""
+  },
+  "legal": {
+    "terms_last_updated": "",
+    "privacy_last_updated": ""
+  },
+  "phone": "",
+  "address": "",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": ""
+  },
+  "seo": {
+    "title": "De Volta ao Controle",
+    "description": "Guias de saúde para entender sinais, exames, prevenção e próximos passos com mais calma e autonomia."
+  }
+}

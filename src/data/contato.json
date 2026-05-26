@@ -1,0 +1,86 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com o De Volta ao Controle para sugestoes de pauta, parcerias ou duvidas sobre o projeto.",
+    "image": "/images/de-volta-hero.png"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Vamos conversar",
+    "titleAccent": "com calma",
+    "subtitle": "Envie sugestoes de temas, propostas ou mensagens sobre o projeto. Conteudos de saude precisam de boas perguntas."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "contato@devoltaaocontrole.com.br",
+      "description": "Para sugestoes, imprensa e parcerias."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10z\"/></svg>",
+      "title": "Editorial",
+      "detail": "Sugira um tema",
+      "description": "Conte quais duvidas de saude voce gostaria de ver explicadas."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 21v-2a4 4 0 0 0-8 0v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M20 8v6M23 11h-6\"/></svg>",
+      "title": "Parcerias",
+      "detail": "Projetos alinhados",
+      "description": "Avaliamos iniciativas educativas com responsabilidade em saude."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulario abaixo e retornaremos assim que possivel.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      {
+        "value": "sugestao",
+        "label": "Sugestao de pauta"
+      },
+      {
+        "value": "duvida",
+        "label": "Duvida sobre o projeto"
+      },
+      {
+        "value": "parceria",
+        "label": "Proposta de parceria"
+      },
+      {
+        "value": "outro",
+        "label": "Outro"
+      }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Escreva sua mensagem...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "O site substitui consulta medica?",
+        "a": "Nao. O conteudo e informativo e deve ser usado como apoio para conversar com profissionais de saude."
+      },
+      {
+        "q": "Vocês fazem diagnostico?",
+        "a": "Nao. Diagnostico e tratamento dependem de avaliacao individual com profissional qualificado."
+      },
+      {
+        "q": "Posso sugerir um tema?",
+        "a": "Sim. Sugestoes sobre exames, rotina, prevencao e preparo para consultas sao bem-vindas."
+      },
+      {
+        "q": "O De Volta ao Controle realiza exames?",
+        "a": "Nao. Publicamos conteudo educativo e orientacoes gerais para apoio ao paciente."
+      }
+    ]
+  }
+}

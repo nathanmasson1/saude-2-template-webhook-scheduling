@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Exames",
+    "slug": "laboratorio",
+    "description": "Exames de sangue, urina e outros indicadores de acompanhamento"
+  },
+  {
+    "name": "Preparo",
+    "slug": "preparo",
+    "description": "Jejum, documentos, medicamentos e cuidados antes de exames"
+  },
+  {
+    "name": "Prevenção",
+    "slug": "checkups",
+    "description": "Rotinas preventivas, rastreios e acompanhamento de saude"
+  },
+  {
+    "name": "Resultados",
+    "slug": "resultados",
+    "description": "Como organizar laudos, valores de referencia e proximos passos"
+  },
+  {
+    "name": "Habitos saudaveis",
+    "slug": "habitos",
+    "description": "Sono, alimentacao, movimento e rotina de cuidado"
+  }
+]
